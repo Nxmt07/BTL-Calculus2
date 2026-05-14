@@ -1,6 +1,18 @@
-# Surface Visualizer and Volume Calculator
+# Surface Visualizer and Volume Calculator for HCMUT Assignment
 
 This Python tool allows users to visualize a 3D surface $z = f(x, y)$ over a specific 2D region $D$ and calculate the volume of the solid bounded by that surface and the $xy$-plane.
+
+## Installation
+
+1. Install the necessary dependencies
+```bash
+pip install -r requirements.txt
+```
+
+2. Open the python main.py file
+```bash
+python main.py
+```
 
 ## Features
 
@@ -17,10 +29,21 @@ The program requires Python 3.x and the following libraries:
 * **Matplotlib**: For 3D plotting and visualization.
 * **SymPy**: For symbolic mathematics, parsing user input, and performing integration.
 * **PyQt5**: Used as the GUI backend for interactive plots.
+* **Python**: Version 3.1x.x
 
-## Installation
+## Usages
+When prompted by the program, use the following syntax to enter your functions:
 
-To install all necessary dependencies, use the provided `requirements.txt` file. Run the following command in your terminal:
 
-```bash
-pip install -r requirements.txt
+| Category | Operation / Function | Python Input | Example |
+| :--- | :--- | :--- | :--- |
+| **Arithmetic** | Addition (+) | `+` | `x + y` |
+| | Subtraction (-) | `-` | `x - y` |
+| | Multiplication (×) | `*` | `2 * x * y` |
+| | Division (÷) | `/` | `x / 2` |
+| | Exponents ($x^n$) | `**` | `x**2` (for $x^2$) |
+| **Functions** | Square Root ($\sqrt{x}$) | `sqrt()` | `sqrt(1 - x**2)` |
+| | Sine / Cosine | `sin()`, `cos()` | `sin(x) + cos(y)` |
+| | Exponential ($e^x$) | `exp()` | `exp(x)` |
+| | Natural Log ($\ln x$) | `log()` | `log(x)` |
+| **Constants** | Constant ($\pi$) | `pi` | `pi * x**2` |
